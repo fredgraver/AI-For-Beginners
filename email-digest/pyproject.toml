@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-digest"
+version = "0.1.0"
+description = "Daily newsletter summarizer for iCloud Mail (Mac.com)"
+authors = [{name="Your Name"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "python-dotenv>=1.0.1",
+  "beautifulsoup4>=4.12.3",
+  "lxml>=5.2.1",
+  "html2text>=2024.2.26",
+  "tiktoken>=0.7.0",
+  "openai>=1.45.0",
+  "pydantic>=2.9.2",
+  "tenacity>=9.0.0",
+  "rich>=13.9.2",
+]
+
+[project.scripts]
+email-digest = "email_digest.cli:main"

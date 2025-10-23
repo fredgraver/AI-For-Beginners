@@ -1,0 +1,8 @@
+__pycache__/
+.env
+.cache/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
